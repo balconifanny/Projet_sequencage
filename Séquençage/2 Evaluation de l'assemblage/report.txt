@@ -1,0 +1,57 @@
+All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
+
+Assembly                     E745      
+# contigs (>= 0 bp)          7         
+# contigs (>= 1000 bp)       7         
+# contigs (>= 5000 bp)       7         
+# contigs (>= 10000 bp)      6         
+# contigs (>= 25000 bp)      5         
+# contigs (>= 50000 bp)      4         
+Total length (>= 0 bp)       3168410   
+Total length (>= 1000 bp)    3168410   
+Total length (>= 5000 bp)    3168410   
+Total length (>= 10000 bp)   3159100   
+Total length (>= 25000 bp)   3141846   
+Total length (>= 50000 bp)   3109423   
+# contigs                    7         
+Largest contig               2765010   
+Total length                 3168410   
+Reference length             2698137   
+GC (%)                       37.70     
+Reference GC (%)             38.15     
+N50                          2765010   
+NG50                         2765010   
+N90                          223688    
+NG90                         2765010   
+auN                          2431533.0 
+auNG                         2855338.1 
+L50                          1         
+LG50                         1         
+L90                          2         
+LG90                         1         
+# misassemblies              86        
+# misassembled contigs       1         
+Misassembled contigs length  2765010   
+# local misassemblies        6         
+# scaffold gap ext. mis.     0         
+# scaffold gap loc. mis.     0         
+# unaligned mis. contigs     3         
+# unaligned contigs          2 + 5 part
+Unaligned length             588937    
+Genome fraction (%)          92.549    
+Duplication ratio            1.033     
+# N's per 100 kbp            0.00      
+# mismatches per 100 kbp     165.50    
+# indels per 100 kbp         14.46     
+Largest alignment            231963    
+Total aligned length         2579417   
+NA50                         80217     
+NGA50                        115967    
+NA90                         -         
+NGA90                        9304      
+auNA                         96050.4   
+auNGA                        112791.6  
+LA50                         11        
+LGA50                        8         
+LA90                         -         
+LGA90                        39        
